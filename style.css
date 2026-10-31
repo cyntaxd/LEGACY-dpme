@@ -1,31 +1,13 @@
 html {
-    background: linear-gradient(to bottom, #000000, #272829, #474747);
+scroll-behavior: smooth;
+}
+
+body {
+    background: radial-gradient(circle at top, #000000, #272829, #4a4949);
     color: white;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    scroll-behavior: smooth;
 }
 
-html::before {
-  content: '';
-  position: fixed;
-  left: 0;
-  width: 100%;
-  height: 100vh;
-  top: -100vh;
-  background-color: #000000;
-  z-index: 250;
-}
-
-html::after {
-  content: '';
-  position: fixed;
-  left: 0;
-  width: 100%;
-  height: 100vh;
-  bottom: -100vh;
-  background-color: #4a4949;
-  z-index: 250;
-}
 
 #particles {
   position: fixed;
@@ -219,6 +201,8 @@ html::after {
   transform: scale(0.95);
 }
 
+
+
 .closeBtn {
     width: 35%;
     height: 30px;
@@ -254,6 +238,9 @@ html::after {
     z-index: 10;
     position: relative;
 }
+
+
+
 
 .self-promo-link {
     vertical-align: middle;
